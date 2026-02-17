@@ -397,18 +397,14 @@ button{ font: inherit; }
   position:absolute; inset:-40px;
   background-image: var(--bg-services);
   background-size: cover;
+  opacity: .2;
   background-position: center;
-  filter: saturate(1.05) contrast(1.02);
-  opacity: .18;
   transform: rotate(-1deg) scale(1.06);
 }
 .services__bg::after{
   content:"";
   position:absolute; inset:0;
-  background:
-    radial-gradient(900px 520px at 18% 30%, rgba(166,214,114,.22), transparent 68%),
-    radial-gradient(1000px 560px at 85% 25%, rgba(240,196,106,.16), transparent 68%),
-    linear-gradient(to bottom, rgba(247,246,241,.90), rgba(247,246,241,.94));
+  background:rgba(0, 99, 16, 0.829);
 }
 
 .services__grid{
