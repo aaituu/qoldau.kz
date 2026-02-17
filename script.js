@@ -176,6 +176,19 @@
         "Документы для импорта",
         "Сопровождение проверок",
       ],
+      svc6Title: "Регистрация иностранной компании в РК",
+svc6List: [
+  "Консультация по выбору формы регистрации (ТОО, филиал, представительство)",
+  "Подготовка учредительных документов",
+  "Юридический адрес",
+  "Регистрация в органах юстиции",
+  "Получение БИН",
+  "Постановка на налоговый учет",
+  "Открытие банковского счета",
+  "Постановка на НДС (при необходимости)",
+  "Получения ЭЦП ключа"
+],
+
 
       svc5Badge: "Консалтинг",
       svc5Title: "Стратегическое сопровождение бизнеса",
@@ -335,6 +348,19 @@
         "Import documentation",
         "Inspection support",
       ],
+      svc6Title: "Registration of a foreign company in Kazakhstan",
+svc6List: [
+  "Consultation on choosing the registration form (LLP, branch, representative office)",
+  "Preparation of incorporation documents",
+  "Legal address",
+  "Registration with justice authorities",
+  "Obtaining a BIN (Business Identification Number)",
+  "Tax registration",
+  "Opening a bank account",
+  "VAT registration (if required)",
+  "Obtaining an EDS (digital signature) key"
+],
+
 
       svc5Badge: "Consulting",
       svc5Title: "Strategic business support",
@@ -347,6 +373,7 @@
       ],
       svc5Btn: "Get a consultation",
       svc5Btn2: "View process",
+      
 
       processKicker: "Process",
       processTitle: "Clear steps — predictable outcome",
