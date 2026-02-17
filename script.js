@@ -80,6 +80,23 @@
   // -------- i18n (RU/EN) --------
   const dict = {
     ru: {
+      navContacts: "Контакты",
+
+contactsTitle: "Контакты",
+contactsDesc: "Свяжитесь с нами удобным способом — ответим в рабочее время.",
+contactsEmailLabel: "Email",
+contactsPhoneLabel: "Телефон",
+contactsAddressLabel: "Адрес",
+contactsAddressValue: "Астана, шоссе Коргалжын 2, Офис №8",
+contactsBtn: "Написать в WhatsApp",
+
+hoursTitle: "График работы",
+hoursSub: "Мы отвечаем в рабочее время.",
+hoursWeekdays: "Пн–Пт",
+hoursWeekend: "Сб–Вс",
+hoursClosed: "Выходной",
+hoursNote: "Если напишете вне графика — мы ответим в ближайшее рабочее время.",
+
       taglineShort: "Регистрация • Экспертиза • Сопровождение",
       navAbout: "О компании",
       navServices: "Услуги",
@@ -92,7 +109,7 @@
       heroTitle:
         "Вывод продукции на рынок Казахстана и ЕАЭС — системно, законно, в срок",
       heroSubtitle:
-        "Qoldau — экспертная компания в сфере государственной регистрации и вывода на рынок агропромышленной и промышленной продукции в РК и странах ЕАЭС. " +
+        "MAG-Qoldau01 — экспертная компания в сфере государственной регистрации и вывода на рынок агропромышленной и промышленной продукции в РК и странах ЕАЭС. " +
         "Мы сопровождаем проекты от идеи до получения официального разрешения и коммерческого запуска.",
       heroBtnWa: "Написать в WhatsApp",
       heroBtnServices: "Смотреть услуги",
@@ -113,7 +130,7 @@
       aboutKicker: "О компании",
       aboutTitle: "Системный оператор регуляторных процессов",
       aboutDesc:
-        "Qoldau — это не посредник, а системный оператор регуляторных процессов. " +
+        "MAG-Qoldau01 — это не посредник, а системный оператор регуляторных процессов. " +
         "Мы работаем с требованиями Министерства сельского хозяйства РК, техническими регламентами ЕАЭС и национальными стандартами.",
       aboutB1Title: "Законный выход на рынок",
       aboutB1Desc:
@@ -137,7 +154,7 @@
         "Фокус: соответствие нормам, прозрачные этапы, ответственность и конфиденциальность.",
 
       servicesKicker: "Услуги",
-      servicesTitle: "Ключевые направления MAG-QOLDAU",
+      servicesTitle: "Ключевые направления MAG-QOLDAU01",
       servicesDesc:
         "Выберите направление — и мы подскажем маршрут, требования и сроки.",
 
@@ -249,7 +266,7 @@ svc6List: [
       footerRight: "Все права защищены.",
 
       msgWA:
-        "Здравствуйте! Интересует консультация MAG-QOLDAU.\n\n" +
+        "Здравствуйте! Интересует консультация MAG-QOLDAU01.\n\n" +
         "1) Что за продукт? (СЗР / удобрение / кормовая добавка / семена / другое)\n" +
         "2) Страна производителя:\n" +
         "3) Казахстан / ЕАЭС:\n" +
@@ -268,7 +285,7 @@ svc6List: [
       heroTitle:
         "Market entry in Kazakhstan and the EAEU — systematic, compliant, on time",
       heroSubtitle:
-        "Qoldau is an expert company in state registration and market entry for agro-industrial and industrial products in Kazakhstan and EAEU countries. " +
+        "MAG-Qoldau01 is an expert company in state registration and market entry for agro-industrial and industrial products in Kazakhstan and EAEU countries. " +
         "We support projects from idea to official approval and commercial launch.",
       heroBtnWa: "Message on WhatsApp",
       heroBtnServices: "View services",
@@ -289,7 +306,7 @@ svc6List: [
       aboutKicker: "About",
       aboutTitle: "A system operator of regulatory processes",
       aboutDesc:
-        "Qoldau is not an intermediary — we operate regulatory processes end-to-end. " +
+        "MAG-Qoldau01 is not an intermediary — we operate regulatory processes end-to-end. " +
         "We work with Kazakhstan Ministry of Agriculture requirements, EAEU technical regulations and national standards.",
       aboutB1Title: "Compliant market entry",
       aboutB1Desc: "We ensure correct documentation and full compliance.",
@@ -309,7 +326,7 @@ svc6List: [
         "Focus: compliance, transparent stages, responsibility and confidentiality.",
 
       servicesKicker: "Services",
-      servicesTitle: "Core направления of MAG-QOLDAU",
+      servicesTitle: "Core направления of MAG-QOLDAU01",
       servicesDesc:
         "Choose a направления — we will outline requirements and timelines.",
 
@@ -422,11 +439,28 @@ svc6List: [
       footerRight: "All rights reserved.",
 
       msgWA:
-        "Hello! I’d like a consultation with MAG-QOLDAU.\n\n" +
+        "Hello! I’d like a consultation with MAG-QOLDAU01.\n\n" +
         "1) Product type (PPP / fertilizer / feed additive / seeds / other):\n" +
         "2) Country of manufacturer:\n" +
         "3) Kazakhstan / EAEU:\n" +
         "4) Current stage of the project:\n",
+        navContacts: "Contacts",
+
+contactsTitle: "Contacts",
+contactsDesc: "Reach out using a convenient channel — we respond during business hours.",
+contactsEmailLabel: "Email",
+contactsPhoneLabel: "Phone",
+contactsAddressLabel: "Address",
+contactsAddressValue: "Astana, Korgalzhyn Highway 2, Office 8",
+contactsBtn: "Message on WhatsApp",
+
+hoursTitle: "Business hours",
+hoursSub: "We respond during business hours.",
+hoursWeekdays: "Mon–Fri",
+hoursWeekend: "Sat–Sun",
+hoursClosed: "Closed",
+hoursNote: "If you message outside business hours, we will reply on the next working day.",
+
     },
   };
 
